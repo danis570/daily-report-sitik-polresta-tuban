@@ -1,0 +1,31 @@
+
+# Environment dan konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# PHP dependencies
+/vendor/
+
+# Node.js dependencies
+/node_modules/
+
+# PHPUnit cache
+/.phpunit.cache/
+
+# Build dan cache
+/cache/
+/tmp/
+
+# Archive hasil packaging
+*.zip
+
+# Log files
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
